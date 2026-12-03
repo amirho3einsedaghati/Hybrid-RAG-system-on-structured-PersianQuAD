@@ -25,3 +25,4 @@ torch==2.14.1+cu130
 transformers==5.22.1
 huggingface_hub==1.33.0
 tiktoken==0.14.0
+asyncio==4.0.0
