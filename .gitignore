@@ -224,3 +224,6 @@ __marimo__/
 
 # External datasets
 datasets/unstructured/
+
+# ignore these files
+docs/Hybrid_RAG_details.zip
